@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CryptoInvest - Guia de Investimentos em Criptomoedas</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="container">
+            <div class="logo">💰 CryptoInvest</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#criptos">Criptos</a></li>
+                <li><a href="#dicas">Dicas</a></li>
+                <li><a href="#contato">Contato</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <section id="inicio" class="hero">
+        <div class="container">
+            <h1>Investimento em Criptomoedas</h1>
+            <p>Seu guia completo para entender e investir em Bitcoin e outras criptomoedas</p>
+            <button class="btn-primary" onclick="document.getElementById('criptos').scrollIntoView({behavior: 'smooth'})">Explorar Criptos</button>
+        </div>
+    </section>
+
+    <section id="criptos" class="cryptos-section">
+        <div class="container">
+            <h2>Principais Criptomoedas Recomendadas</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" onclick="filterCryptos('all')">Todas</button>
+                <button class="filter-btn" onclick="filterCryptos('high')">Alto Potencial</button>
+                <button class="filter-btn" onclick="filterCryptos('stable')">Estáveis</button>
+                <button class="filter-btn" onclick="filterCryptos('emerging')">Emergentes</button>
+            </div>
+            <div id="cryptoGrid" class="crypto-grid"></div>
+        </div>
+    </section>
+
+    <section id="dicas" class="tips-section">
+        <div class="container">
+            <h2>Dicas de Investimento</h2>
+            <div class="tips-grid">
+                <div class="tip-card">
+                    <div class="tip-icon">📚</div>
+                    <h3>Estude Antes de Investir</h3>
+                    <p>Entenda a tecnologia blockchain, as tendências do mercado e analise o histórico das criptomoedas antes de aplicar seu dinheiro.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⚖️</div>
+                    <h3>Diversifique Sua Carteira</h3>
+                    <p>Não coloque todo seu dinheiro em uma única criptomoeda. Distribua seus investimentos entre diferentes ativos e tipos.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">🔒</div>
+                    <h3>Segurança em Primeiro Lugar</h3>
+                    <p>Use carteiras seguras, ative autenticação de dois fatores, guarde suas chaves privadas em local seguro e nunca compartilhe informações sensíveis.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">💡</div>
+                    <h3>Invista a Longo Prazo</h3>
+                    <p>O mercado de criptomoedas é volátil. Mantenha uma perspectiva de longo prazo e não se deixe levar pelo pânico de curto prazo.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">📊</div>
+                    <h3>Acompanhe as Tendências</h3>
+                    <p>Leia notícias do setor, acompanhe análises técnicas e mantenha-se atualizado sobre regulamentações em diferentes países.</p>
+                </div>
+                <div class="tip-card">
+                    <div class="tip-icon">⚠️</div>
+                    <h3>Cuidado com Promessas Mirabolantes</h3>
+                    <p>Evite esquemas de pirâmide, promessas de lucro garantido ou projetos sem fundamentação técnica. Se parece bom demais, provavelmente é.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="stats-section">
+        <div class="container">
+            <h2>Estatísticas do Mercado</h2>
+            <div class="stats-grid">
+                <div class="stat-card">
+                    <h3>Capitalização de Mercado</h3>
+                    <p id="marketCap" class="stat-value">Carregando...</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Bitcoin Dominância</h3>
+                    <p class="stat-value">~45%</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Projetos Ativos</h3>
+                    <p class="stat-value">10.000+</p>
+                </div>
+                <div class="stat-card">
+                    <h3>Volatilidade Média</h3>
+                    <p class="stat-value">Alta</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="contato" class="contact-section">
+        <div class="container">
+            <h2>Entre em Contato</h2>
+            <form class="contact-form" onsubmit="handleSubmit(event)">
+                <input type="text" placeholder="Seu Nome" required>
+                <input type="email" placeholder="Seu Email" required>
+                <textarea placeholder="Sua Mensagem" rows="5" required></textarea>
+                <button type="submit" class="btn-primary">Enviar Mensagem</button>
+            </form>
+            <p id="formMessage" class="form-message"></p>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 CryptoInvest. Todos os direitos reservados.</p>
+            <p class="disclaimer">⚠️ Aviso Legal: Este site é apenas para fins educacionais. Não é aconselhamento financeiro. Sempre consulte um profissional antes de investir.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
